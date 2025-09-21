@@ -1,0 +1,46 @@
+Make a professional website where I enter the multiple or single target username of Instagram and scan post use the Gemini api key with 6-5 modal and comment in that post api key: AIzaSyCy_ZbcdfIvSUuuQVhZ4FW34DAFDEE-iIE
+
+And may other options 
+
+Remove the start and stop function 
+In website 
+
+Log all chat total comments of that post in last 
+
+Advance ui 
+
+Auto reaction function of the username target 
+
+
+And add multiple accounts of username and password working like bots automatic 
+
+Make a script directly host on world wide public ip and
+
+
+Use directly run in background using pm2 inside the script
+
+
+
+
+
+
+
+
+
+Can we create a script which will login my Instagram account and understand the post of another account and do comment automatically using Gemini api key?
+
+Add a prompt to train ai you are mlbb player mage tank mm and my game id is 260594252 my server is 9375, talk like human nature
+
+
+Username and password login that account and comment in target username posted 
+
+ and 
+
+Target username means monitor the post or reels read the caption and description understand the post and comment on that post or reels
+
+
+Single target comment on post 
+
+
+
+Make a website site
